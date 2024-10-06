@@ -17,3 +17,7 @@ Brainfuck - Wikipedia https://ja.wikipedia.org/wiki/Brainfuck
 実行可能なバイナリを添付します。  
 BrainF*ckそのものの処理系の他に、派生言語とサンプルコードが含まれます。  
 [BrainFuck.zip](https://github.com/user-attachments/files/17268327/BrainFuck.zip)
+
+# 実行例
+> >Brainfuck.exe -i goodday.bf
+> Good Day!
