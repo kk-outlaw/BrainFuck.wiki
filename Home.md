@@ -19,5 +19,5 @@ BrainF*ckそのものの処理系の他に、派生言語とサンプルコー�
 [BrainFuck.zip](https://github.com/user-attachments/files/17268327/BrainFuck.zip)
 
 # 実行例
-> >Brainfuck.exe -i goodday.bf  
+> C:\>Brainfuck.exe -i goodday.bf  
 > Good Day!  
